@@ -1,0 +1,8 @@
+require "tinyweb"
+
+app = TinyWeb.new
+
+app.get("/") { "<h1>Hello, Myrland!</h1>" }
+app.get("/game") { "<h2>Game page</h2>" }
+
+app.run(4567)
